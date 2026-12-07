@@ -76,6 +76,7 @@ intentional contract changes.
 
 ### Changed
 
+- Removed the weekly cron trigger from the Security workflow; it still runs on pushes and pull requests to `main`.
 - Project status is described as an M1 technical preview rather than a complete
   production-ready MVP.
 - API business routes enforce configured OIDC bearer authentication,
